@@ -27,3 +27,4 @@ print(x.imag)
 <img width="178" height="171" alt="image" src="https://github.com/user-attachments/assets/21914aab-73b9-4a4c-be55-262010e44aa2" />
 
 ## Result
+Thus, To write a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts is done.
